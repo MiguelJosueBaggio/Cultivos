@@ -1,0 +1,201 @@
+id,cultivo,variedad,finca,superficie_ha,produccion_kg,lluvia_mm,tipo_riego,fecha_cosecha,anio,rendimiento_kg_ha,clasificacion_sup
+1,papa,Spunta,finca don pedro,9.47,132281.7,277.5,sin asignar,,2024.0,13968.500527983106,Mediano
+2,papa,Kennebec,finca los olivos,2.59,25470.2,310.0,manto,2024-03-15,2024.0,9834.054054054055,Mediano
+3,papa,Spunta,finca don pedro,7.8,153804.0,999.0,goteo,2024-03-15,2024.0,19718.46153846154,Mediano
+4,papa,Spunta,finca don pedro,10.96,116042.3,999.0,goteo,,2024.0,10587.80109489051,Grande
+5,vid,Malbec,finca el parral,7.38,999999.0,999.0,goteo,,2024.0,135501.21951219512,Mediano
+6,papa,Spunta,finca el parral,3.91,68309.2,70.5,goteo,,2025.0,17470.383631713554,Mediano
+7,vid,Malbec,finca don pedro,1.35,72638.8,20.0,aspersion,,2024.0,53806.51851851852,Pequeño
+8,papa,Kennebec,finca don pedro,6.95,82213.4,332.0,goteo,,2024.0,11829.266187050358,Mediano
+9,vid,Malbec,finca el parral,6.98,104387.0,999.0,goteo,2024-03-15,2024.0,14955.15759312321,Mediano
+10,vid,malbec,finca el parral,1.71,21486.7,397.0,sin asignar,,2024.0,12565.321637426901,Pequeño
+11,papa,Spunta ,finca el parral,9.91,68309.2,70.5,manto,,2024.0,6892.956609485368,Mediano
+12,durazno,Diamante,finca el parral,3.42,35803.2,236.0,goteo,,2024.0,10468.771929824561,Mediano
+13,durazno,Diamante ,finca el parral,4.47,64115.5,999.0,goteo,,2024.0,14343.51230425056,Mediano
+14,durazno,Diamante,finca el parral,11.81,141581.2,999.0,manto,2024-03-15,2024.0,11988.247248094835,Grande
+15,durazno,Diamante ,finca los olivos,6.39,65593.1,387.0,goteo,2024-03-15,2024.0,10264.960876369329,Mediano
+16,papa,Kennebec,finca los olivos,3.47,50661.4,20.0,manto,,Sin Asignar,14599.827089337175,Mediano
+17,tomate,Platense,finca el parral,3.71,55663.3,999.0,goteo,2024-03-15,2024.0,15003.584905660378,Mediano
+18,vid,Malbec,finca don pedro,11.7,126818.8,999.0,goteo,,2024.0,10839.213675213676,Grande
+19,papa,Spunta ,finca don pedro,8.06,71174.3,20.0,aspersion,,2025.0,8830.558312655086,Mediano
+20,tomate,Roma,finca el parral,6.28,86469.6,84.0,goteo,2024-03-15,2024.0,13769.044585987262,Mediano
+21,durazno,Carson,finca don pedro,9.1,159529.5,999.0,aspersion,,2025.0,17530.714285714286,Mediano
+22,vid,Malbec,finca los olivos,11.27,168602.6,259.0,goteo,,2024.0,14960.301685891749,Grande
+23,vid,Malbec,finca el parral,8.58,99484.3,235.0,goteo,,2024.0,11594.90675990676,Mediano
+24,durazno,Diamante,finca el parral,10.7,88555.0,20.0,aspersion,,2024.0,8276.168224299066,Grande
+25,durazno,Diamante,finca el parral,0.95,10481.0,999.0,manto,,2024.0,11032.631578947368,Pequeño
+26,vid,Cabernet,finca el parral,11.65,72638.8,999.0,goteo,,2024.0,6235.090128755365,Grande
+27,durazno,Diamante,finca los olivos,11.02,136907.2,999.0,aspersion,,2025.0,12423.520871143377,Grande
+28,vid,Bonarda,finca el parral,1.88,61603.7,256.5,goteo,,2024.0,32767.925531914894,Pequeño
+29,vid,malbec,finca los olivos,7.58,93158.6,999.0,aspersion,2024-03-15,2024.0,12290.05277044855,Mediano
+30,vid,Cabernet,finca don pedro,9.71,143433.0,235.0,goteo,,2024.0,14771.67868177137,Mediano
+31,tomate,Roma,finca el parral,1.3,90513.70000000001,999.0,goteo,,2024.0,69625.92307692308,Pequeño
+32,vid,Bonarda,finca el parral,6.2,999999.0,259.0,goteo,,2024.0,161290.16129032258,Mediano
+33,papa,Spunta ,finca el parral,8.91,82657.2,317.0,aspersion,,2025.0,9276.902356902356,Mediano
+34,papa,Kennebec,finca el parral,6.64,500.0,70.5,manto,,2024.0,75.30120481927712,Mediano
+35,durazno,Diamante ,finca los olivos,7.77,97004.2,200.0,aspersion,,2024.0,12484.453024453025,Mediano
+36,vid,Malbec,finca el parral,8.98,120863.2,20.0,sin asignar,,2024.0,13459.153674832962,Mediano
+37,papa,Kennebec,finca don pedro,8.62,68309.2,194.0,aspersion,2024-03-15,2024.0,7924.501160092807,Mediano
+38,durazno,Diamante ,finca don pedro,9.44,128233.4,999.0,manto,,2024.0,13584.046610169491,Mediano
+39,papa,Spunta,finca el parral,9.06,134182.2,20.0,goteo,2024-03-15,2024.0,14810.397350993378,Mediano
+40,durazno,Carson,finca el parral,11.92,104156.6,63.0,aspersion,,2024.0,8737.96979865772,Grande
+41,tomate,Roma,finca los olivos,11.43,193197.2,999.0,manto,,2024.0,16902.642169728784,Grande
+42,durazno,Diamante,finca el parral,11.84,177382.3,273.0,aspersion,,2025.0,14981.613175675675,Grande
+43,durazno,Diamante ,finca el parral,9.04,92007.9,273.0,goteo,,2024.0,10177.865044247788,Mediano
+44,papa,Kennebec,finca don pedro,10.18,500.0,70.5,goteo,,Sin Asignar,49.115913555992144,Grande
+45,durazno,Diamante ,finca el parral,7.23,110338.5,999.0,aspersion,,2024.0,15261.203319502074,Mediano
+46,vid,Malbec,finca los olivos,4.62,42206.4,317.0,sin asignar,2024-03-15,2024.0,9135.584415584415,Mediano
+47,tomate,Platense,finca el parral,2.04,16907.2,999.0,goteo,,2024.0,8287.843137254902,Mediano
+48,vid,Bonarda,finca don pedro,10.9,125159.8,100.0,aspersion,,2024.0,11482.550458715596,Grande
+49,vid,Malbec,finca los olivos,9.34,61603.7,256.5,goteo,,2025.0,6595.6852248394,Mediano
+50,durazno,Diamante,finca don pedro,10.55,138757.4,999.0,aspersion,,2024.0,13152.36018957346,Grande
+51,durazno,Diamante,finca el parral,2.87,999999.0,20.0,sin asignar,,Sin Asignar,348431.70731707313,Mediano
+52,vid,Malbec,finca el parral,9.77,151265.0,20.0,goteo,,2024.0,15482.59979529171,Mediano
+53,tomate,Roma,finca don pedro,8.7,147483.0,999.0,goteo,,2024.0,16952.068965517243,Mediano
+54,vid,Malbec,finca el parral,2.93,61603.7,116.0,aspersion,,2024.0,21025.153583617746,Mediano
+55,durazno,Carson,finca el parral,6.99,82396.2,999.0,sin asignar,,2024.0,11787.72532188841,Mediano
+56,vid,malbec,finca el parral,2.26,23638.6,360.0,goteo,,Sin Asignar,10459.557522123894,Mediano
+57,durazno,Diamante ,finca los olivos,7.12,77530.65,111.0,goteo,,2024.0,10889.136235955055,Mediano
+58,vid,malbec,finca el parral,2.86,50564.6,999.0,sin asignar,,2025.0,17679.93006993007,Mediano
+59,durazno,Diamante,finca don pedro,7.33,85704.6,176.0,manto,,Sin Asignar,11692.305593451569,Mediano
+60,papa,Spunta,finca el parral,7.35,93460.8,70.5,sin asignar,,2025.0,12715.755102040817,Mediano
+61,papa,Kennebec,finca el parral,6.75,83905.4,20.0,goteo,,Sin Asignar,12430.429629629629,Mediano
+62,durazno,Diamante ,finca don pedro,7.79,133042.8,20.0,goteo,,2024.0,17078.664955070602,Mediano
+63,papa,Spunta ,finca el parral,3.17,53876.5,20.0,goteo,,2024.0,16995.741324921135,Mediano
+64,durazno,Diamante ,finca el parral,6.2,95570.6,20.0,manto,,2024.0,15414.612903225807,Mediano
+65,durazno,Diamante ,finca los olivos,4.43,133042.8,999.0,aspersion,2024-03-15,2024.0,30032.234762979682,Mediano
+66,vid,Bonarda,finca don pedro,8.48,113863.0,20.0,goteo,,2024.0,13427.240566037735,Mediano
+67,vid,malbec,finca los olivos,7.53,61603.7,256.5,goteo,2024-03-15,2024.0,8181.102257636121,Mediano
+68,papa,Kennebec,finca don pedro,8.97,155572.7,70.5,sin asignar,,2024.0,17343.66778149387,Mediano
+69,durazno,Diamante ,finca don pedro,7.3,500.0,999.0,goteo,,2025.0,68.4931506849315,Mediano
+70,durazno,Carson,finca los olivos,5.47,103622.8,20.0,aspersion,,2024.0,18943.83912248629,Mediano
+71,tomate,Roma,finca los olivos,0.65,9513.0,999.0,goteo,,Sin Asignar,14635.384615384615,Pequeño
+72,papa,Spunta ,finca don pedro,9.7,111490.5,277.5,goteo,,2024.0,11493.865979381444,Mediano
+73,vid,Cabernet,finca el parral,5.11,69477.6,259.0,goteo,,2024.0,13596.399217221135,Mediano
+74,vid,Cabernet,finca los olivos,10.47,126476.0,20.0,goteo,,2025.0,12079.847182425978,Grande
+75,vid,Malbec,finca el parral,3.24,29141.9,20.0,aspersion,,2024.0,8994.413580246914,Mediano
+76,papa,Spunta,finca el parral,0.81,7949.6,277.5,goteo,,2024.0,9814.32098765432,Pequeño
+77,durazno,Diamante,finca el parral,5.21,70441.7,329.0,goteo,,2024.0,13520.479846449136,Mediano
+78,vid,Bonarda,finca el parral,3.59,48164.7,259.0,goteo,,Sin Asignar,13416.350974930361,Mediano
+79,vid,malbec,finca don pedro,9.96,999999.0,999.0,goteo,,2025.0,100401.50602409638,Mediano
+80,papa,Spunta ,finca don pedro,7.37,103218.1,70.5,sin asignar,,2024.0,14005.16960651289,Mediano
+81,durazno,Diamante ,finca el parral,1.45,20345.7,999.0,goteo,,Sin Asignar,14031.517241379312,Pequeño
+82,papa,Spunta,finca los olivos,6.575,9135.5,310.0,aspersion,,2024.0,1389.4296577946768,Mediano
+83,papa,Spunta,finca el parral,6.2,92280.9,310.0,sin asignar,,2024.0,14884.016129032258,Mediano
+84,vid,malbec,finca el parral,9.79,172509.5,999.0,aspersion,,Sin Asignar,17620.990806945865,Mediano
+85,durazno,Carson,finca el parral,5.47,999999.0,999.0,sin asignar,,Sin Asignar,182815.17367458867,Mediano
+86,papa,Spunta,finca don pedro,11.13,197118.8,152.0,sin asignar,,2024.0,17710.58400718778,Grande
+87,vid,Bonarda,finca el parral,6.6,81908.1,259.0,aspersion,,2024.0,12410.318181818184,Mediano
+88,vid,Bonarda,finca los olivos,11.89,95148.2,259.0,aspersion,,Sin Asignar,8002.371740958788,Grande
+89,durazno,Diamante,finca el parral,11.82,185369.9,999.0,sin asignar,,2024.0,15682.732656514381,Grande
+90,vid,malbec,finca el parral,3.69,96155.85,259.0,aspersion,,Sin Asignar,26058.495934959352,Mediano
+91,tomate,Roma,finca don pedro,5.54,194842.2,999.0,sin asignar,,2025.0,35170.07220216607,Mediano
+92,vid,Malbec,finca los olivos,0.92,16166.9,259.0,manto,,2024.0,17572.717391304348,Pequeño
+93,tomate,Roma,finca don pedro,9.22,137933.1,138.0,manto,,2024.0,14960.206073752712,Mediano
+94,tomate,Platense,finca don pedro,3.64,999999.0,999.0,goteo,,2024.0,274725.0,Mediano
+95,papa,Spunta ,finca don pedro,8.82,71174.3,310.0,aspersion,,2025.0,8069.648526077098,Mediano
+96,vid,Bonarda,finca los olivos,6.75,112353.3,256.5,goteo,,2025.0,16644.933333333334,Mediano
+97,papa,Spunta,finca los olivos,1.72,25782.6,70.5,goteo,,Sin Asignar,14989.883720930233,Pequeño
+98,papa,Spunta ,finca los olivos,7.8,161744.5,277.5,manto,,2025.0,20736.47435897436,Mediano
+99,durazno,Diamante ,finca los olivos,5.47,89714.6,999.0,goteo,,2024.0,16401.206581352835,Mediano
+100,durazno,Diamante,finca los olivos,5.95,63872.15,999.0,goteo,,2024.0,10734.81512605042,Mediano
+101,papa,Spunta,finca don pedro,9.95,999999.0,999.0,manto,,2025.0,100502.41206030152,Mediano
+102,papa,Spunta ,finca el parral,8.48,68309.2,20.0,manto,2024-03-15,2024.0,8055.330188679244,Mediano
+103,durazno,Diamante ,finca el parral,7.84,93891.4,273.0,aspersion,,2024.0,11975.94387755102,Mediano
+104,papa,Kennebec,finca el parral,5.94,105030.7,70.5,manto,,Sin Asignar,17681.936026936026,Mediano
+105,durazno,Carson,finca don pedro,2.63,133042.8,20.0,goteo,2024-03-15,2024.0,50586.61596958175,Mediano
+106,durazno,Carson,finca don pedro,11.82,112240.4,273.0,aspersion,,2024.0,9495.80372250423,Grande
+107,durazno,Diamante,finca don pedro,6.03,54567.3,999.0,manto,,2024.0,9049.303482587065,Mediano
+108,papa,Kennebec,finca el parral,1.33,17745.4,310.0,sin asignar,,2024.0,13342.406015037594,Pequeño
+109,vid,Malbec,finca los olivos,2.43,999999.0,272.0,goteo,2024-03-15,2024.0,411522.2222222222,Mediano
+110,durazno,Carson,finca don pedro,6.07,88671.8,176.0,manto,,2025.0,14608.20428336079,Mediano
+111,vid,Cabernet,finca el parral,2.33,38952.6,999.0,goteo,2024-03-15,2024.0,16717.854077253218,Mediano
+112,durazno,Carson,finca don pedro,3.13,56225.3,20.0,goteo,2024-03-15,2024.0,17963.35463258786,Mediano
+113,durazno,Diamante ,finca los olivos,9.04,500.0,273.0,goteo,2024-03-15,2024.0,55.30973451327434,Mediano
+114,durazno,Carson,finca el parral,10.54,179254.0,273.0,aspersion,,Sin Asignar,17007.020872865276,Grande
+115,vid,Bonarda,finca los olivos,8.73,149198.5,20.0,aspersion,,2024.0,17090.320733104236,Mediano
+116,papa,Spunta ,finca el parral,8.12,72695.2,310.0,manto,2024-03-15,2024.0,8952.610837438424,Mediano
+117,papa,Spunta ,finca don pedro,10.66,132399.8,277.5,goteo,2024-03-15,2024.0,12420.243902439022,Grande
+118,papa,Kennebec,finca el parral,4.86,68309.2,70.5,sin asignar,2024-03-15,2024.0,14055.390946502057,Mediano
+119,durazno,Carson,finca los olivos,1.91,77530.65,999.0,goteo,,2025.0,40591.963350785336,Pequeño
+120,vid,Cabernet,finca el parral,6.02,61603.7,256.5,goteo,2024-03-15,2024.0,10233.172757475084,Mediano
+121,papa,Kennebec,finca el parral,2.15,37406.1,20.0,aspersion,,2024.0,17398.18604651163,Mediano
+122,papa,Spunta ,finca los olivos,4.8,39240.8,377.0,sin asignar,2024-03-15,2024.0,8175.166666666668,Mediano
+123,vid,Bonarda,finca el parral,8.17,112516.0,210.0,goteo,,2024.0,13771.848225214198,Mediano
+124,durazno,Diamante,finca el parral,1.75,25384.0,273.0,aspersion,,2024.0,14505.142857142857,Pequeño
+125,papa,Kennebec,finca el parral,4.28,61212.9,354.0,goteo,2024-03-15,2024.0,14302.079439252337,Mediano
+126,tomate,Platense,finca los olivos,9.23,120031.1,999.0,goteo,2024-03-15,2024.0,13004.45287107259,Mediano
+127,vid,malbec,finca el parral,5.98,71423.0,259.0,aspersion,2024-03-15,2024.0,11943.645484949831,Mediano
+128,durazno,Diamante ,finca don pedro,1.19,20639.8,20.0,goteo,,2024.0,17344.36974789916,Pequeño
+129,vid,Malbec,finca el parral,8.75,104991.7,999.0,aspersion,,2024.0,11999.051428571429,Mediano
+130,vid,Cabernet,finca el parral,6.19,97323.1,999.0,sin asignar,2024-03-15,2024.0,15722.633279483038,Mediano
+131,vid,Malbec,finca los olivos,2.51,29135.4,256.5,goteo,2024-03-15,2024.0,11607.729083665341,Mediano
+132,papa,Kennebec,finca el parral,1.6,22781.7,275.0,aspersion,,Sin Asignar,14238.5625,Pequeño
+133,vid,Cabernet,finca don pedro,3.17,37751.7,999.0,goteo,,Sin Asignar,11909.053627760251,Mediano
+134,papa,Spunta,finca el parral,0.68,7759.4,20.0,manto,,2024.0,11410.882352941175,Pequeño
+135,durazno,Diamante ,finca el parral,6.295,999999.0,999.0,sin asignar,,2025.0,158856.07625099286,Mediano
+136,durazno,Diamante,finca los olivos,4.33,63628.8,999.0,sin asignar,2024-03-15,2024.0,14694.87297921478,Mediano
+137,durazno,Diamante,finca el parral,7.8,121277.3,61.0,manto,2024-03-15,2024.0,15548.371794871795,Mediano
+138,papa,Spunta ,finca el parral,8.98,140860.3,280.0,aspersion,2024-03-15,2024.0,15686.00222717149,Mediano
+139,vid,malbec,finca el parral,3.99,42418.2,259.0,manto,,2024.0,10631.12781954887,Mediano
+140,vid,Bonarda,finca don pedro,7.11,97163.5,20.0,goteo,,2024.0,13665.752461322081,Mediano
+141,papa,Spunta ,finca el parral,0.76,7248.8,999.0,sin asignar,,2024.0,9537.894736842105,Pequeño
+142,vid,malbec,finca el parral,6.28,500.0,235.0,aspersion,2024-03-15,2024.0,79.61783439490445,Mediano
+143,durazno,Carson,finca el parral,1.72,24782.2,176.0,goteo,,2024.0,14408.255813953489,Pequeño
+144,vid,Bonarda,finca los olivos,1.16,17342.4,20.0,goteo,2024-03-15,2024.0,14950.344827586208,Pequeño
+145,durazno,Diamante ,finca el parral,3.18,32461.5,20.0,aspersion,,2025.0,10208.018867924528,Mediano
+146,durazno,Carson,finca el parral,4.95,87309.2,999.0,goteo,,2024.0,17638.222222222223,Mediano
+147,durazno,Carson,finca los olivos,9.04,133042.8,999.0,goteo,2024-03-15,2024.0,14717.12389380531,Mediano
+148,durazno,Carson,finca don pedro,4.82,57573.8,66.0,goteo,,2024.0,11944.771784232365,Mediano
+149,vid,Malbec,finca los olivos,0.94,15996.6,249.0,goteo,2024-03-15,2024.0,17017.659574468085,Pequeño
+150,vid,malbec,finca el parral,6.39,72638.8,201.0,aspersion,2024-03-15,2024.0,11367.57433489828,Mediano
+151,papa,Kennebec,finca el parral,4.52,71174.3,20.0,goteo,2024-03-15,2024.0,15746.52654867257,Mediano
+152,papa,Spunta,finca el parral,4.89,49178.1,20.0,goteo,,Sin Asignar,10056.871165644172,Mediano
+153,durazno,Diamante ,finca los olivos,7.42,102575.8,320.0,goteo,,2024.0,13824.23180592992,Mediano
+154,papa,Spunta ,finca el parral,4.97,47895.1,999.0,goteo,,2024.0,9636.841046277666,Mediano
+155,papa,Spunta ,finca los olivos,7.81,79745.0,70.5,sin asignar,,2024.0,10210.627400768246,Mediano
+156,durazno,Diamante,finca el parral,2.4,22361.5,999.0,aspersion,,Sin Asignar,9317.291666666668,Mediano
+157,vid,Bonarda,finca don pedro,2.24,20020.2,235.0,manto,,2025.0,8937.589285714284,Mediano
+158,vid,Cabernet,finca don pedro,5.12,81923.6,115.0,aspersion,,2024.0,16000.703125,Mediano
+159,durazno,Carson,finca los olivos,9.25,77266.3,176.0,sin asignar,,Sin Asignar,8353.113513513514,Mediano
+160,vid,Cabernet,finca el parral,7.9,500.0,20.0,sin asignar,2024-03-15,2024.0,63.291139240506325,Mediano
+161,papa,Spunta,finca el parral,5.13,85889.7,70.5,sin asignar,,2025.0,16742.631578947367,Mediano
+162,vid,Malbec,finca don pedro,1.17,13270.6,999.0,sin asignar,,2024.0,11342.393162393164,Pequeño
+163,vid,Cabernet,finca el parral,7.38,113331.9,259.0,goteo,2024-03-15,2024.0,15356.626016260163,Mediano
+164,papa,Spunta,finca los olivos,7.26,500.0,20.0,aspersion,,2025.0,68.87052341597796,Mediano
+165,vid,malbec,finca don pedro,3.48,42792.1,999.0,manto,,2024.0,12296.580459770115,Mediano
+166,papa,Spunta ,finca los olivos,7.8,113766.4,133.0,manto,,2024.0,14585.435897435897,Mediano
+167,vid,Cabernet,finca don pedro,3.67,58247.5,256.5,goteo,,2024.0,15871.25340599455,Mediano
+168,papa,Spunta ,finca el parral,7.63,103920.1,310.0,manto,,2024.0,13619.934469200525,Mediano
+169,vid,Cabernet,finca el parral,6.19,110154.2,999.0,manto,,Sin Asignar,17795.508885298867,Mediano
+170,papa,Spunta,finca los olivos,8.78,68309.2,70.5,manto,,2025.0,7780.091116173121,Mediano
+171,papa,Spunta ,finca el parral,6.75,59516.5,161.0,goteo,,2024.0,8817.25925925926,Mediano
+172,vid,malbec,finca el parral,1.22,999999.0,999.0,manto,,2024.0,819671.3114754099,Pequeño
+173,durazno,Carson,finca el parral,8.09,77795.0,115.0,sin asignar,,2024.0,9616.19283065513,Mediano
+174,vid,Malbec,finca el parral,9.68,113443.1,235.0,goteo,2024-03-15,2024.0,11719.328512396694,Mediano
+175,papa,Spunta,finca el parral,4.09,59005.4,70.5,goteo,,2025.0,14426.748166259169,Mediano
+176,tomate,Roma,finca don pedro,11.81,111098.0,999.0,manto,,2024.0,9407.112616426757,Grande
+177,tomate,Roma,finca el parral,5.3,94557.8,999.0,goteo,,2024.0,17841.094339622643,Mediano
+178,vid,Malbec,finca el parral,8.77,72638.8,999.0,manto,2024-03-15,2024.0,8282.645381984037,Mediano
+179,tomate,Roma,finca el parral,5.78,66920.7,999.0,goteo,,Sin Asignar,11577.975778546712,Mediano
+180,vid,Cabernet,finca los olivos,4.5,56265.8,999.0,goteo,,2025.0,12503.511111111111,Mediano
+181,vid,Cabernet,finca el parral,6.93,93158.6,235.0,manto,,2024.0,13442.799422799424,Mediano
+182,durazno,Diamante ,finca el parral,0.88,9714.7,999.0,goteo,,2024.0,11039.43181818182,Pequeño
+183,durazno,Diamante ,finca don pedro,6.95,63313.8,999.0,sin asignar,,2024.0,9109.89928057554,Mediano
+184,vid,Malbec,finca los olivos,11.61,107677.4,235.0,aspersion,,2025.0,9274.539190353144,Grande
+185,papa,Spunta,finca el parral,7.8,999999.0,314.0,manto,,2025.0,128205.0,Mediano
+186,durazno,Diamante ,finca el parral,3.95,133042.8,20.0,goteo,,2024.0,33681.72151898734,Mediano
+187,vid,Bonarda,finca los olivos,7.09,103430.7,999.0,goteo,2024-03-15,2024.0,14588.251057827927,Mediano
+188,vid,Malbec,finca el parral,0.79,93158.6,235.0,manto,,Sin Asignar,117922.27848101266,Pequeño
+189,vid,Cabernet,finca el parral,8.58,89011.8,999.0,goteo,,2025.0,10374.335664335664,Mediano
+190,papa,Spunta,finca el parral,7.8,43330.3,999.0,goteo,,2025.0,5555.166666666667,Mediano
+191,durazno,Diamante,finca el parral,6.68,77530.65,999.0,aspersion,,2024.0,11606.384730538923,Mediano
+192,tomate,Roma,finca el parral,5.07,44975.6,999.0,goteo,,2025.0,8870.927021696252,Mediano
+193,vid,Cabernet,finca don pedro,5.23,89308.1,235.0,goteo,,2024.0,17076.118546845126,Mediano
+194,tomate,Roma,finca el parral,10.04,84392.1,999.0,goteo,2024-03-15,2024.0,8405.587649402392,Grande
+195,vid,Malbec,finca el parral,1.42,16397.8,999.0,goteo,,2025.0,11547.74647887324,Pequeño
+196,durazno,Diamante,finca el parral,2.27,22061.0,999.0,goteo,,2024.0,9718.502202643172,Mediano
+197,vid,Bonarda,finca el parral,1.47,17630.7,999.0,aspersion,,2024.0,11993.673469387755,Pequeño
+198,durazno,Diamante ,finca el parral,3.67,40601.7,176.0,goteo,,2024.0,11063.133514986375,Mediano
+199,tomate,Platense,finca el parral,5.02,500.0,370.0,manto,,Sin Asignar,99.60159362549801,Mediano
+200,vid,Cabernet,finca los olivos,7.82,61603.7,256.5,manto,2024-03-15,2024.0,7877.710997442455,Mediano
